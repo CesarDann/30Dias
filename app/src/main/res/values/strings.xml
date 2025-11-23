@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">30dias</string>
+
+    <string name="titulo1">Imagine - John Lennon</string>
+    <string name="descripcion1">Una canción icónica que invita a la reflexión sobre la paz y la unidad mundial.</string>
+
+    <string name="titulo2">Bohemian Rhapsody - Queen</string>
+    <string name="descripcion2">Obra maestra del rock con cambios de ritmo y una narrativa única.</string>
+
+    <string name="titulo3">Hallelujah - Leonard Cohen</string>
+    <string name="descripcion3">Balada poética que ha tocado corazones en múltiples versiones.</string>
+
+    <string name="titulo4">Shape of You - Ed Sheeran</string>
+    <string name="descripcion4">Éxito pop moderno con ritmo contagioso y letra romántica.</string>
+
+    <string name="titulo5">La Flaca - Jarabe de Palo</string>
+    <string name="descripcion5">Clásico del rock latino que mezcla humor y melancolía.</string>
+
+    <string name="titulo6">Clocks - Coldplay</string>
+    <string name="descripcion6">Melodía hipnótica que transmite nostalgia y esperanza.</string>
+
+    <string name="titulo7">Smooth - Santana ft. Rob Thomas</string>
+    <string name="descripcion7">Fusión de rock y ritmos latinos con una energía envolvente.</string>
+
+    <string name="titulo8">Let It Be - The Beatles</string>
+    <string name="descripcion8">Mensaje de paz y aceptación frente a la adversidad.</string>
+
+    <string name="titulo9">Vivir mi vida - Marc Anthony</string>
+    <string name="descripcion9">Himno de celebración y superación personal.</string>
+
+    <string name="titulo10">Fix You - Coldplay</string>
+    <string name="descripcion10">Canción emotiva sobre el apoyo en momentos difíciles.</string>
+
+    <string name="titulo11">Hotel California - Eagles</string>
+    <string name="descripcion11">Narrativa misteriosa con solos de guitarra inolvidables.</string>
+
+    <string name="titulo12">Rolling in the Deep - Adele</string>
+    <string name="descripcion12">Poderosa interpretación sobre el desamor y la resiliencia.</string>
+
+    <string name="titulo13">Somewhere Over the Rainbow - Israel Kamakawiwo ole</string>
+    <string name="descripcion13">Versión suave y esperanzadora del clásico inmortal.</string>
+
+    <string name="titulo14">Titanium - David Guetta ft. Sia</string>
+    <string name="descripcion14">Himno de fortaleza y empoderamiento personal.</string>
+
+    <string name="titulo15">Perfect - Ed Sheeran</string>
+    <string name="descripcion15">Balada romántica que celebra el amor sincero.</string>
+
+    <string name="titulo16">Dont Stop Believin - Journey</string>
+    <string name="descripcion16">Canción motivadora que inspira a seguir adelante.</string>
+
+    <string name="titulo17">Bésame Mucho - Consuelo Velázquez</string>
+    <string name="descripcion17">Bolero clásico que expresa amor y deseo con elegancia.</string>
+
+    <string name="titulo18">Creep - Radiohead</string>
+    <string name="descripcion18">Canción introspectiva sobre la inseguridad y el aislamiento.</string>
+
+    <string name="titulo19">Amor Eterno - Rocío Dúrcal</string>
+    <string name="descripcion19">Homenaje profundo al amor que trasciende la vida.</string>
+
+    <string name="titulo20">Happy - Pharrell Williams</string>
+    <string name="descripcion20">Melodía alegre que contagia optimismo y energía positiva.</string>
+
+    <string name="titulo21">Stand by Me - Ben E. King</string>
+    <string name="descripcion21">Promesa de compañía y apoyo incondicional.</string>
+
+    <string name="titulo22">La Bicicleta - Shakira y Carlos Vives</string>
+    <string name="descripcion22">Celebración de la vida cotidiana y la cultura colombiana.</string>
+
+    <string name="titulo23">Time After Time - Cyndi Lauper</string>
+    <string name="descripcion23">Canción sobre la fidelidad y el amor duradero.</string>
+
+    <string name="titulo24">Color Esperanza - Diego Torres</string>
+    <string name="descripcion24">Mensaje de esperanza y superación frente a la adversidad.</string>
+
+    <string name="titulo25">Shallow - Lady Gaga y Bradley Cooper</string>
+    <string name="descripcion25">Exploración emocional de la vulnerabilidad y el amor.</string>
+
+    <string name="titulo26">Yesterday - The Beatles</string>
+    <string name="descripcion26">Reflexión melancólica sobre el paso del tiempo y la pérdida.</string>
+
+    <string name="titulo27">Te regalo - Carla Morrison</string>
+    <string name="descripcion27">Canción íntima que expresa amor con sencillez y ternura.</string>
+
+    <string name="titulo28">Eye of the Tiger - Survivor</string>
+    <string name="descripcion28">Himno de motivación y lucha personal.</string>
+
+    <string name="titulo29">A Thousand Years - Christina Perri</string>
+    <string name="descripcion29">Balada romántica que habla de amor eterno y paciencia.</string>
+
+    <string name="titulo30">El Sol No Regresa - La Quinta Estación</string>
+    <string name="descripcion30">Canción poderosa sobre el desamor y la resiliencia emocional.</string>
+</resources>
